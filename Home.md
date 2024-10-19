@@ -5,7 +5,7 @@ Segue o link para o desafio técnico de avaliação, bem como as ferramentas de 
 ### Lista dos Repositorio para Submissao do Projeto.
 
 1. Terencio Gaspar - Flutter - : [[DesafioFlutter_2024](https://github.com/sirius-ao/DesafioFlutter_2024)]
-1. Gomes Mateus - Laravel/PHP - : [inserir link do GitHub]
+1. Gomes Mateus - Laravel/PHP - : [[DesafioLaravel_2024](https://github.com/sirius-ao/DesafioLaravel_2024)]
 1. Jimilson - Angular - : [inserir link do GitHub]
 1. Gerson Paulo - Angular - : [inserir link do GitHub]
 1. Joao Malunguidi/Kelvin - Angular - : [inserir link do GitHub]
