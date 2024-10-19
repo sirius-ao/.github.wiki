@@ -6,10 +6,10 @@ Segue o link para o desafio técnico de avaliação, bem como as ferramentas de 
 
 1. Terencio Gaspar - Flutter - : [[DesafioFlutter_2024](https://github.com/sirius-ao/DesafioFlutter_2024)]
 1. Gomes Mateus - Laravel/PHP - : [[DesafioLaravel_2024](https://github.com/sirius-ao/DesafioLaravel_2024)]
-1. Jimilson - Angular - : [inserir link do GitHub]
-1. Gerson Paulo - Angular - : [inserir link do GitHub]
-1. Joao Malunguidi/Kelvin - Angular - : [inserir link do GitHub]
-1. Osvaldo Gonsalves - UI UX - : [inserir link do GitHub]
+1. Jimilson - Angular - : [[Desafio_angular_01](https://github.com/sirius-ao/Desafio_angular_01)]
+1. Gerson Paulo - Angular - : [[Desafio_angular_02](https://github.com/sirius-ao/Desafio_angular_02)]
+1. Joao Malunguidi/Kelvin - Angular - : [[Desafio_angular_03](https://github.com/sirius-ao/Desafio_angular_03)]
+1. Osvaldo Gonsalves - UI UX - : [[Redesing do Site so-casas]](https://so-casas.com/)
 
 
 Qualquer dúvida, estamos à disposição.
